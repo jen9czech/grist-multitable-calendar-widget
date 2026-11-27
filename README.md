@@ -2,6 +2,8 @@
 
 A read-only calendar displaying all-day events from any number of tables in the same Grist document. It offers month, week and day views, Monday-first weeks, navigation, and per-type colors shared across tables.
 
+![Calendar widget showing events and options](screenshot.png)
+
 ## Install
 
 1. Host `index.html`, `style.css`, and `app.js` together on an HTTPS web server accessible from your Grist instance (for example, GitHub Pages or your own static server).
